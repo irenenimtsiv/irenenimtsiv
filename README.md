@@ -16,10 +16,11 @@ Estudiante de DAW en el IES Tetuán de las Victorias (Madrid) con base en desarr
 
 ## Trayectoria y formación
 
-* **CODICERT** *(Prácticas Backend)* — Desarrollo de lógica de servidor con PHP, consultas SQL y flujo ágil.
-* **Joyería Suárez & APM Monaco** *(Operaciones y ERP)* — Control de stock, trazabilidad, operativa con Navision/Jira y seguimiento de KPIs.
-* **GS DAW** — [IES Tetuán de las Victorias](https://educamadrid.educa.madrid.org/web/ies.tetuandelasvictorias.madrid/) *(en curso)*.
-* **GS Estilismo de Indumentaria** — Escuela de Arte y Superior de Diseño de Moda de Madrid (Artediez).
+* **CODICERT** · *Prácticas Backend* — PHP, SQL, lógica de servidor y flujo ágil.
+* **Joyería Suárez & APM Monaco** · *Operaciones y ERP* — Control de stock, trazabilidad, Dynamics NAV (Navision), Jira y KPIs.
+* **GS DAW** · *IES Tetuán de las Victorias (Madrid)* — Desarrollo de Aplicaciones Web (en curso).
+* **GS Estilismo de Indumentaria** · *Artediez* — Base de diseño y criterio visual.
+
 
 ## Proyectos
 
