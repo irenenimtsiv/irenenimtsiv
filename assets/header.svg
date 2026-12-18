@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="210" viewBox="0 0 920 210" role="img" aria-label="Irene Nimtsiv — Junior Business Analyst &amp; Developer">
+  <defs>
+    <style>
+      .card { fill: #f8f8f7; stroke: #e5e5e3; stroke-width: 1; }
+      .eyebrow-dot { fill: #ea580c; }
+      .eyebrow { fill: #52525b; font: 600 12px ui-monospace, SFMono-Regular, Menlo, monospace; letter-spacing: 1.4px; }
+      .title { fill: #111111; font: 700 44px system-ui, -apple-system, sans-serif; }
+      .subtitle { fill: #52525b; font: 400 22px system-ui, -apple-system, sans-serif; }
+      .divider { stroke: #e4e4e7; stroke-width: 1; }
+      .meta { fill: #71717a; font: 400 13px ui-monospace, SFMono-Regular, Menlo, monospace; }
+      .grid-dot { fill: #d4d4d8; }
+      .bar { fill: #d4d4d8; }
+      .bar-accent { fill: #ea580c; }
+      @media (prefers-color-scheme: dark) {
+        .card { fill: #141416; stroke: #27272a; }
+        .eyebrow { fill: #a1a1aa; }
+        .title { fill: #fafafa; }
+        .subtitle { fill: #a1a1aa; }
+        .divider { stroke: #27272a; }
+        .meta { fill: #a1a1aa; }
+        .grid-dot { fill: #3f3f46; }
+        .bar { fill: #3f3f46; }
+      }
+    </style>
+  </defs>
+
+  <rect class="card" x="1" y="1" width="918" height="208" rx="12" />
+
+  <rect class="eyebrow-dot" x="48" y="34" width="9" height="9" rx="1" />
+  <text class="eyebrow" x="68" y="43">IRENE-IRE / PORTFOLIO</text>
+
+  <text class="title" x="48" y="96">Irene Nimtsiv</text>
+  <text class="subtitle" x="48" y="132">Junior BA &amp; Developer · DAW</text>
+
+  <line class="divider" x1="48" y1="158" x2="872" y2="158" />
+  <text class="meta" x="48" y="182">DAW · 2026–2027 · Madrid, España · Java · PHP · SQL · TS/Vue · Jira &amp; Navision</text>
+
+  <rect class="bar" x="670" y="54" width="120" height="8" rx="4" />
+  <rect class="bar" x="695" y="74" width="95" height="8" rx="4" />
+  <rect class="bar" x="715" y="94" width="75" height="8" rx="4" />
+  <rect class="bar" x="670" y="114" width="120" height="8" rx="4" />
+  <rect class="bar-accent" x="752" y="110" width="10" height="16" rx="2" />
+  <circle class="grid-dot" cx="825" cy="58" r="2" />
+  <circle class="grid-dot" cx="845" cy="58" r="2" />
+  <circle class="grid-dot" cx="865" cy="58" r="2" />
+  <circle class="grid-dot" cx="825" cy="78" r="2" />
+  <circle class="grid-dot" cx="845" cy="78" r="2" />
+  <circle class="grid-dot" cx="865" cy="78" r="2" />
+  <circle class="grid-dot" cx="825" cy="98" r="2" />
+  <circle class="grid-dot" cx="845" cy="98" r="2" />
+  <circle class="grid-dot" cx="865" cy="98" r="2" />
+  <circle class="grid-dot" cx="825" cy="118" r="2" />
+  <circle class="grid-dot" cx="845" cy="118" r="2" />
+  <circle class="grid-dot" cx="865" cy="118" r="2" />
+</svg>
