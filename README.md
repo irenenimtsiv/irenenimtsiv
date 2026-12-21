@@ -118,12 +118,12 @@ Stock control and traceability, Dynamics NAV (Navision), task tracking in Jira a
 
 | Area | Tools and use |
 | :--- | :--- |
-| **Backend** | <img src="./icons/php.svg" width="18" align="center"> <img src="./icons/java.svg" width="18" align="center"> PHP for server-side logic during the CODICERT internship; Java in the DAW degree. |
-| **Databases** | <img src="./icons/mysql.svg" width="18" align="center"> <img src="./icons/oracle.svg" width="18" align="center"> SQL queries during the CODICERT internship; relational databases with MySQL and Oracle. |
-| **Frontend** | <img src="./icons/js.svg" width="18" align="center"> <img src="./icons/ts.svg" width="18" align="center"> <img src="./icons/vue.svg" width="18" align="center"> Currently learning JavaScript, TypeScript and Vue in the DAW degree. |
-| **ERP & management** | <img src="./icons/nav.svg" width="18" align="center"> <img src="./icons/jira.svg" width="18" align="center"> Stock, traceability and KPIs in Navision; task tracking in Jira. |
-| **Design** | <img src="./icons/figma.svg" width="18" align="center"> Interface design in Figma, backed by my visual training at Artediez. |
-| **Version control** | <img src="./icons/git.svg" width="18" align="center"> Git and GitHub for my projects and this repository. |
+| **Backend** | <img src="./icons/php.svg" width="26" height="26" alt="PHP" align="absmiddle">&nbsp;<img src="./icons/java.svg" width="26" height="26" alt="Java" align="absmiddle">&nbsp;&nbsp;PHP for server-side logic during the CODICERT internship; Java in the DAW degree. |
+| **Databases** | <img src="./icons/mysql.svg" width="26" height="26" alt="MySQL" align="absmiddle">&nbsp;<img src="./icons/oracle.svg" width="26" height="26" alt="Oracle" align="absmiddle">&nbsp;&nbsp;SQL queries during the CODICERT internship; relational databases with MySQL and Oracle. |
+| **Frontend** | <img src="./icons/javascript.svg" width="26" height="26" alt="JavaScript" align="absmiddle">&nbsp;<img src="./icons/typescript.svg" width="26" height="26" alt="TypeScript" align="absmiddle">&nbsp;<img src="./icons/vue.svg" width="26" height="26" alt="Vue" align="absmiddle">&nbsp;&nbsp;Currently learning JavaScript, TypeScript and Vue in the DAW degree. |
+| **ERP & management** | <img src="./icons/navision.svg" width="26" height="26" alt="Dynamics NAV (Navision)" align="absmiddle">&nbsp;<img src="./icons/jira.svg" width="26" height="26" alt="Jira" align="absmiddle">&nbsp;&nbsp;Stock, traceability and KPIs in Navision; task tracking in Jira. |
+| **Design** | <img src="./icons/figma.svg" width="26" height="26" alt="Figma" align="absmiddle">&nbsp;&nbsp;Interface design in Figma, backed by my visual training at Artediez. |
+| **Version control** | <img src="./icons/git.svg" width="26" height="26" alt="Git" align="absmiddle">&nbsp;&nbsp;Git and GitHub for my projects and this repository. |
 
 ### Projects
 
