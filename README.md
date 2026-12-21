@@ -118,12 +118,12 @@ Stock control and traceability, Dynamics NAV (Navision), task tracking in Jira a
 
 | Area | Tools and use |
 | :--- | :--- |
-| **Backend** | PHP for server-side logic during the CODICERT internship; Java in the DAW degree. |
-| **Databases** | SQL queries during the CODICERT internship; relational databases with MySQL and Oracle. |
-| **Frontend** | Currently learning JavaScript, TypeScript and Vue in the DAW degree. |
-| **ERP & management** | Stock, traceability and KPIs in Navision; task tracking in Jira. |
-| **Design** | Interface design in Figma, backed by my visual training at Artediez. |
-| **Version control** | Git and GitHub for my projects and this repository. |
+| **Backend** | <img src="./icons/php.svg" width="18" align="center"> <img src="./icons/java.svg" width="18" align="center"> PHP for server-side logic during the CODICERT internship; Java in the DAW degree. |
+| **Databases** | <img src="./icons/mysql.svg" width="18" align="center"> <img src="./icons/oracle.svg" width="18" align="center"> SQL queries during the CODICERT internship; relational databases with MySQL and Oracle. |
+| **Frontend** | <img src="./icons/js.svg" width="18" align="center"> <img src="./icons/ts.svg" width="18" align="center"> <img src="./icons/vue.svg" width="18" align="center"> Currently learning JavaScript, TypeScript and Vue in the DAW degree. |
+| **ERP & management** | <img src="./icons/nav.svg" width="18" align="center"> <img src="./icons/jira.svg" width="18" align="center"> Stock, traceability and KPIs in Navision; task tracking in Jira. |
+| **Design** | <img src="./icons/figma.svg" width="18" align="center"> Interface design in Figma, backed by my visual training at Artediez. |
+| **Version control** | <img src="./icons/git.svg" width="18" align="center"> Git and GitHub for my projects and this repository. |
 
 ### Projects
 
